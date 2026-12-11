@@ -25,4 +25,4 @@ jobs:
           context: .
           platforms: linux/amd64
           push: true
-          tags: ghcr.io/${{ github.repository_owner }}/hytale-java27:latest
+          tags: ghcr.io/zanaret/hytale-java27:latest
